@@ -1,0 +1,112 @@
+<style>
+  @import url("https://fonts.radian628.com/css2?family=Roboto+Condensed");
+
+  body {
+    text-align: center;
+    perspective: 100vw;
+    overflow: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+  }
+
+  * {
+    transform-style: preserve-3d;
+  }
+
+  #title-card-video {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    transform: translateY(-50%);
+    z-index: 3;
+  }
+
+  #title-card-preview {
+    position: absolute;
+    width: 100vw;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+
+  #title-card-after {
+    position: absolute;
+    width: 100vw;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 1;
+  }
+
+  #title-card {
+    height: max(calc(100vw * 334 / 640), 100vh);
+    position: relative;
+  }
+
+  .fullscreen-card {
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .center-contents {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .badmo-quote-container {
+    font-family: "Roboto Condensed";
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 4vw;
+    color: #ccc;
+  }
+
+  .badmo-quote {
+    width: 50vw;
+    margin-bottom: 20px;
+  }
+
+  .badmo-quote-citation {
+    font-size: max(16px, 1.5vw);
+    font-weight: 200;
+    color: #aaa;
+  }
+
+  .badmo-quote-symbol {
+    font-size: 8vw;
+    margin-bottom: -0.5lh;
+  }
+</style>
+<div id="title-card">
+  <video id="title-card-video" style="opacity: 0" muted>
+    <source
+      type="video/mp4"
+      src="https://scp-sandbox-3.wdfiles.com/local--files/collab%3Abadmonition/badmonition-intro-highres.mp4"
+    />
+  </video>
+  <img
+    id="title-card-after"
+    src="https://scp-sandbox-3.wdfiles.com/local--files/collab%3Abadmonition/badmonition2.webp"
+  />
+  <img
+    id="title-card-preview"
+    src="https://scp-sandbox-3.wdfiles.com/local--files/collab%3Abadmonition/badmonition1.webp"
+  />
+</div>
+
+<section class="fullscreen-card center-contents">
+  <div class="badmo-quote-container">
+    <div class="badmo-quote-symbol">"</div>
+    <div class="badmo-quote">
+      If you're not breaking things, you're not innovating.
+    </div>
+    <div class="badmo-quote-citation">- Stockton Rush</div>
+  </div>
+</section>
+
+<section class="fullscreen-card"></section>
